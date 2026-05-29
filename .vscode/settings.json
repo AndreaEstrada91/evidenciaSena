@@ -1,0 +1,8 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\Andrea Carolina\\Documents\\artechsanias_repo\\ArtechsaniasJDBC\\lib\\mysql-connector-j-8.3.0.jar",
+        "c:\\apache-tomcat-9.0.118\\lib\\jsp-api.jar",
+        "c:\\apache-tomcat-9.0.118\\lib\\servlet-api.jar"
+    ]
+}
